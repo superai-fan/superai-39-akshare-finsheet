@@ -1,0 +1,30 @@
+{
+  "id": "superai-39",
+  "slug": "akshare-finsheet",
+  "name_en": "SuperAI FinSheet Studio",
+  "name_zh": "SuperAI 财报看板通",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "finance",
+    "reports",
+    "spreadsheet",
+    "metrics",
+    "analytics",
+    "财报看板",
+    "财务分析",
+    "三表拆解"
+  ],
+  "summary_en": "Local financial statement parser and visual dashboard for public PDF/CSV balance sheets, income, and cashflow metrics.",
+  "summary_zh": "本地公开财报 PDF/CSV 财务三表指标解析与可视化看板工具（纯数据分析，非投资建议）。",
+  "homepage": "https://superai.fan/plugins/akshare-finsheet",
+  "repository": "https://github.com/superai-fan/superai-39-akshare-finsheet",
+  "zero_trust_verified": true
+}
